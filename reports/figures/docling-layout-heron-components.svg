@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 262" width="720" height="262" role="img" aria-label="Size of each component, numbers stored" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="720" height="262" fill="#ffffff"/>
+<line x1="230" y1="6" x2="230" y2="240" stroke="#c2c2c2"/>
+<text x="220.0" y="23.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">model.backbone</text>
+<path d="M230,11 h396.0 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-396.0 z" fill="#257de0"/>
+<text x="638.0" y="23.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">23.6M</text>
+<text x="220.0" y="49.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">model.encoder</text>
+<path d="M230,37 h183.4 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-183.4 z" fill="#257de0"/>
+<text x="425.4" y="49.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">11.1M</text>
+<text x="220.0" y="75.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">model.decoder</text>
+<path d="M230,63 h113.6 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-113.6 z" fill="#257de0"/>
+<text x="355.6" y="75.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">6.9M</text>
+<text x="220.0" y="101.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">model.encoder_input_proj</text>
+<path d="M230,89 h11.6 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-11.6 z" fill="#257de0"/>
+<text x="253.6" y="101.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">920.6K</text>
+<text x="220.0" y="127.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">model.decoder_input_proj</text>
+<path d="M230,115 h0.0 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-0.0 z" fill="#257de0"/>
+<text x="241.4" y="127.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">199.7K</text>
+<text x="220.0" y="153.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">model.enc_bbox_head</text>
+<path d="M230,141 h0.0 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-0.0 z" fill="#257de0"/>
+<text x="240.2" y="153.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">132.6K</text>
+<text x="220.0" y="179.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">model.enc_output</text>
+<path d="M230,167 h0.0 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-0.0 z" fill="#257de0"/>
+<text x="239.1" y="179.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">66.3K</text>
+<text x="220.0" y="205.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">model.denoising_class_embed</text>
+<path d="M230,193 h0.0 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-0.0 z" fill="#257de0"/>
+<text x="239.0" y="205.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">4.6K</text>
+<text x="220.0" y="231.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">model.enc_score_head</text>
+<path d="M230,219 h0.0 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-0.0 z" fill="#257de0"/>
+<text x="239.0" y="231.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">4.4K</text>
+<text x="230.0" y="258.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">numbers stored</text>
+</svg>

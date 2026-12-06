@@ -1,0 +1,93 @@
+### VERSION
+ClamAV 1.5.5/28202/Sat Dec  5 06:24:21 2026
+### LIMIT OPTIONS
+    --max-filesize=#n                    Files larger than this will be skipped and assumed clean.
+    --max-scansize=#n                    The maximum amount of data to scan for each container file (**).
+    --pcre-max-filesize=#n               Maximum size file to perform PCRE subsig matching.
+### RUN 1: default settings
+/scan/intfloat--multilingual-e5-large/special_tokens_map.json: OK
+/scan/intfloat--multilingual-e5-large/tokenizer_config.json: OK
+/scan/intfloat--multilingual-e5-large/tokenizer.json: OK
+/scan/intfloat--multilingual-e5-large/config.json: OK
+/scan/docling-project--docling-layout-heron/model.safetensors: OK
+/scan/docling-project--docling-layout-heron/preprocessor_config.json: OK
+/scan/docling-project--docling-layout-heron/config.json: OK
+/scan/docling-project--docling-models/model_artifacts/tableformer/accurate/tm_config.json: OK
+/scan/docling-project--docling-models/model_artifacts/tableformer/accurate/tableformer_accurate.safetensors: OK
+/scan/docling-project--docling-models/config.json: OK
+/scan/sentence-transformers--all-MiniLM-L6-v2/special_tokens_map.json: OK
+/scan/sentence-transformers--all-MiniLM-L6-v2/vocab.txt: OK
+/scan/sentence-transformers--all-MiniLM-L6-v2/tokenizer_config.json: OK
+/scan/sentence-transformers--all-MiniLM-L6-v2/tokenizer.json: OK
+/scan/sentence-transformers--all-MiniLM-L6-v2/config.json: OK
+
+----------- SCAN SUMMARY -----------
+Known viruses: 3628216
+Engine version: 1.5.5
+Scanned directories: 8
+Scanned files: 15
+Infected files: 0
+Data scanned: 26.99 MiB
+Data read: 383.58 MiB (ratio 0.07:1)
+Time: 7.997 sec (0 m 7 s)
+Start Date: 2026:12:05 15:25:32
+End Date:   2026:12:05 15:25:40
+### RUN 2: default limits, alert when a limit is exceeded
+/scan/intfloat--multilingual-e5-large/special_tokens_map.json: OK
+/scan/intfloat--multilingual-e5-large/tokenizer_config.json: OK
+/scan/intfloat--multilingual-e5-large/tokenizer.json: OK
+/scan/intfloat--multilingual-e5-large/config.json: OK
+/scan/docling-project--docling-layout-heron/model.safetensors: Heuristics.Limits.Exceeded.MaxFileSize FOUND
+/scan/docling-project--docling-layout-heron/model.safetensors: Virus(es) detected ERROR
+/scan/docling-project--docling-layout-heron/preprocessor_config.json: OK
+/scan/docling-project--docling-layout-heron/config.json: OK
+/scan/docling-project--docling-models/model_artifacts/tableformer/accurate/tm_config.json: OK
+/scan/docling-project--docling-models/model_artifacts/tableformer/accurate/tableformer_accurate.safetensors: Heuristics.Limits.Exceeded.MaxFileSize FOUND
+/scan/docling-project--docling-models/model_artifacts/tableformer/accurate/tableformer_accurate.safetensors: Virus(es) detected ERROR
+/scan/docling-project--docling-models/config.json: OK
+/scan/sentence-transformers--all-MiniLM-L6-v2/special_tokens_map.json: OK
+/scan/sentence-transformers--all-MiniLM-L6-v2/vocab.txt: OK
+/scan/sentence-transformers--all-MiniLM-L6-v2/tokenizer_config.json: OK
+/scan/sentence-transformers--all-MiniLM-L6-v2/tokenizer.json: OK
+/scan/sentence-transformers--all-MiniLM-L6-v2/config.json: OK
+
+----------- SCAN SUMMARY -----------
+Known viruses: 3628216
+Engine version: 1.5.5
+Scanned directories: 8
+Scanned files: 13
+Infected files: 0
+Total errors: 2
+Data scanned: 26.99 MiB
+Data read: 383.58 MiB (ratio 0.07:1)
+Time: 6.739 sec (0 m 6 s)
+Start Date: 2026:12:05 15:25:40
+End Date:   2026:12:05 15:25:47
+### RUN 3: limits raised to 2000M
+/scan/intfloat--multilingual-e5-large/special_tokens_map.json: OK
+/scan/intfloat--multilingual-e5-large/tokenizer_config.json: OK
+/scan/intfloat--multilingual-e5-large/tokenizer.json: OK
+/scan/intfloat--multilingual-e5-large/config.json: OK
+/scan/docling-project--docling-layout-heron/model.safetensors: OK
+/scan/docling-project--docling-layout-heron/preprocessor_config.json: OK
+/scan/docling-project--docling-layout-heron/config.json: OK
+/scan/docling-project--docling-models/model_artifacts/tableformer/accurate/tm_config.json: OK
+/scan/docling-project--docling-models/model_artifacts/tableformer/accurate/tableformer_accurate.safetensors: OK
+/scan/docling-project--docling-models/config.json: OK
+/scan/sentence-transformers--all-MiniLM-L6-v2/special_tokens_map.json: OK
+/scan/sentence-transformers--all-MiniLM-L6-v2/vocab.txt: OK
+/scan/sentence-transformers--all-MiniLM-L6-v2/tokenizer_config.json: OK
+/scan/sentence-transformers--all-MiniLM-L6-v2/tokenizer.json: OK
+/scan/sentence-transformers--all-MiniLM-L6-v2/config.json: OK
+
+----------- SCAN SUMMARY -----------
+Known viruses: 3628216
+Engine version: 1.5.5
+Scanned directories: 8
+Scanned files: 15
+Infected files: 0
+Data scanned: 807.84 MiB
+Data read: 383.58 MiB (ratio 2.11:1)
+Time: 23.631 sec (0 m 23 s)
+Start Date: 2026:12:05 15:25:47
+End Date:   2026:12:05 15:26:10

@@ -1,0 +1,5 @@
+# Downloaded model files (384 MB). Recreate with tools/fetch.sh
+artifacts/
+
+__pycache__/
+*.pyc

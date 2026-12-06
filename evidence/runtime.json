@@ -1,0 +1,273 @@
+{
+  "stack": {
+    "docling": "2.156.0",
+    "docling-core": "2.109.0",
+    "docling-ibm-models": "4.0.5",
+    "docling-graph": "1.10.0",
+    "transformers": "5.26.0",
+    "tokenizers": "0.23.3",
+    "safetensors": "0.8.0",
+    "torch": "2.15.0",
+    "huggingface_hub": "2.6.0",
+    "litellm": "1.112.2",
+    "tiktoken": "0.14.0",
+    "modelaudit": "0.2.59"
+  },
+  "packages_installed": 181,
+  "runs": [
+    {
+      "name": "isolated",
+      "description": "No network interface; offline switches set",
+      "steps": [
+        {
+          "step": "Docling: convert PDF with layout model and TableFormer",
+          "ok": true,
+          "detail": {
+            "pages": 6,
+            "tables": 6,
+            "text_items": 98,
+            "pictures": 1
+          },
+          "seconds": 27.0,
+          "events": [
+            {
+              "event": "process",
+              "target": "uname"
+            }
+          ]
+        },
+        {
+          "step": "docling-graph: chunk with the all-MiniLM-L6-v2 tokenizer",
+          "ok": true,
+          "detail": {
+            "chunks": 35,
+            "tokenizer": "HuggingFaceTokenizer"
+          },
+          "seconds": 7.0,
+          "events": []
+        },
+        {
+          "step": "Docling chunker with the multilingual-e5-large tokenizer",
+          "ok": true,
+          "detail": {
+            "chunks": 21,
+            "tokenizer": "XLMRobertaTokenizer",
+            "largest_chunk_tokens": 508
+          },
+          "seconds": 2.2,
+          "events": []
+        },
+        {
+          "step": "Import the LLM client library used by docling-graph (litellm)",
+          "ok": true,
+          "detail": {
+            "litellm": "1.112.2"
+          },
+          "seconds": 0.0,
+          "events": []
+        }
+      ],
+      "network_connection_attempts": {},
+      "local_socket_attempts": {
+        "/var/run/nscd/socket": 2
+      },
+      "programs_started": {
+        "/opt/venv/bin/python": 1,
+        "/usr/bin/uname": 1
+      },
+      "files_opened": [
+        "docling-project--docling-layout-heron/model.safetensors",
+        "docling-project--docling-layout-heron/config.json",
+        "docling-project--docling-layout-heron/preprocessor_config.json",
+        "docling-project--docling-models/model_artifacts/tableformer/accurate/tableformer_accurate.safetensors",
+        "docling-project--docling-models/model_artifacts/tableformer/accurate/tm_config.json",
+        "intfloat--multilingual-e5-large/tokenizer.json",
+        "intfloat--multilingual-e5-large/tokenizer_config.json",
+        "intfloat--multilingual-e5-large/special_tokens_map.json",
+        "intfloat--multilingual-e5-large/config.json",
+        "sentence-transformers--all-MiniLM-L6-v2/tokenizer.json",
+        "sentence-transformers--all-MiniLM-L6-v2/tokenizer_config.json",
+        "sentence-transformers--all-MiniLM-L6-v2/special_tokens_map.json",
+        "sentence-transformers--all-MiniLM-L6-v2/config.json"
+      ],
+      "files_never_opened": [
+        "docling-project--docling-models/config.json",
+        "sentence-transformers--all-MiniLM-L6-v2/vocab.txt"
+      ],
+      "system_calls_traced": 15433
+    },
+    {
+      "name": "defaults",
+      "description": "No network interface; library defaults, no switches",
+      "steps": [
+        {
+          "step": "Docling: convert PDF with layout model and TableFormer",
+          "ok": true,
+          "detail": {
+            "pages": 6,
+            "tables": 6,
+            "text_items": 98,
+            "pictures": 1
+          },
+          "seconds": 28.2,
+          "events": [
+            {
+              "event": "process",
+              "target": "uname"
+            }
+          ]
+        },
+        {
+          "step": "docling-graph: chunk with the all-MiniLM-L6-v2 tokenizer",
+          "ok": true,
+          "detail": {
+            "chunks": 35,
+            "tokenizer": "HuggingFaceTokenizer"
+          },
+          "seconds": 8.0,
+          "events": []
+        },
+        {
+          "step": "Docling chunker with the multilingual-e5-large tokenizer",
+          "ok": true,
+          "detail": {
+            "chunks": 21,
+            "tokenizer": "XLMRobertaTokenizer",
+            "largest_chunk_tokens": 508
+          },
+          "seconds": 1.9,
+          "events": []
+        },
+        {
+          "step": "Import the LLM client library used by docling-graph (litellm)",
+          "ok": true,
+          "detail": {
+            "litellm": "1.112.2"
+          },
+          "seconds": 0.0,
+          "events": []
+        }
+      ],
+      "network_connection_attempts": {
+        "10.255.255.254:53": 8
+      },
+      "local_socket_attempts": {
+        "/var/run/nscd/socket": 4
+      },
+      "programs_started": {
+        "/opt/venv/bin/python": 1,
+        "/usr/bin/uname": 1
+      },
+      "files_opened": [
+        "docling-project--docling-layout-heron/model.safetensors",
+        "docling-project--docling-layout-heron/config.json",
+        "docling-project--docling-layout-heron/preprocessor_config.json",
+        "docling-project--docling-models/model_artifacts/tableformer/accurate/tableformer_accurate.safetensors",
+        "docling-project--docling-models/model_artifacts/tableformer/accurate/tm_config.json",
+        "intfloat--multilingual-e5-large/tokenizer.json",
+        "intfloat--multilingual-e5-large/tokenizer_config.json",
+        "intfloat--multilingual-e5-large/special_tokens_map.json",
+        "intfloat--multilingual-e5-large/config.json",
+        "sentence-transformers--all-MiniLM-L6-v2/tokenizer.json",
+        "sentence-transformers--all-MiniLM-L6-v2/tokenizer_config.json",
+        "sentence-transformers--all-MiniLM-L6-v2/special_tokens_map.json",
+        "sentence-transformers--all-MiniLM-L6-v2/config.json"
+      ],
+      "files_never_opened": [
+        "docling-project--docling-models/config.json",
+        "sentence-transformers--all-MiniLM-L6-v2/vocab.txt"
+      ],
+      "system_calls_traced": 15448
+    }
+  ],
+  "hub": [
+    {
+      "step": "AutoTokenizer.from_pretrained('sentence-transformers/all-MiniLM-L6-v2')",
+      "ok": true,
+      "detail": {
+        "tokenizer": "BertTokenizer"
+      },
+      "downloaded": [
+        "config.json",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "vocab.txt"
+      ],
+      "asked_but_absent": [
+        "added_tokens.json",
+        "chat_template.jinja"
+      ]
+    },
+    {
+      "step": "AutoTokenizer.from_pretrained('intfloat/multilingual-e5-large')",
+      "ok": true,
+      "detail": {
+        "tokenizer": "XLMRobertaTokenizer"
+      },
+      "downloaded": [
+        "config.json",
+        "sentencepiece.bpe.model",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json"
+      ],
+      "asked_but_absent": [
+        "added_tokens.json",
+        "chat_template.jinja"
+      ]
+    }
+  ],
+  "pip_audit": {
+    "packages_listed": 182,
+    "not_audited": [
+      "torch",
+      "torchvision"
+    ],
+    "vulnerable": [
+      {
+        "package": "pip",
+        "version": "25.0.1",
+        "advisories": [
+          "PYSEC-2026-1795",
+          "PYSEC-2026-1796",
+          "PYSEC-2026-196",
+          "PYSEC-2026-2875",
+          "PYSEC-2026-2876",
+          "PYSEC-2026-3721"
+        ]
+      },
+      {
+        "package": "setuptools",
+        "version": "78.1.0",
+        "advisories": [
+          "GHSA-xmj3-9gf7-h52w",
+          "PYSEC-2025-49",
+          "PYSEC-2026-3447"
+        ]
+      }
+    ]
+  },
+  "modelaudit": {
+    "files_scanned": 15,
+    "bytes_scanned": 402211074,
+    "total_checks": 65,
+    "passed_checks": 65,
+    "failed_checks": 0,
+    "scanner_names": [
+      "manifest",
+      "safetensors",
+      "jinja2_template",
+      "text"
+    ],
+    "issues": [
+      {
+        "severity": "info",
+        "message": "Datasets with unspecified licenses detected (1 file). Verify data usage rights.",
+        "files": [
+          "docling-project--docling-models/model_artifacts/tableformer/accurate/tm_config.json"
+        ]
+      }
+    ]
+  }
+}

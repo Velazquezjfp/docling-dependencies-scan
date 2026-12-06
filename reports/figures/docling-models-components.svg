@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 106" width="720" height="106" role="img" aria-label="Size of each component, numbers stored" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="720" height="106" fill="#ffffff"/>
+<line x1="230" y1="6" x2="230" y2="84" stroke="#c2c2c2"/>
+<text x="220.0" y="23.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">_tag_transformer</text>
+<path d="M230,11 h396.0 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-396.0 z" fill="#257de0"/>
+<text x="638.0" y="23.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">40.5M</text>
+<text x="220.0" y="49.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">_bbox_decoder</text>
+<path d="M230,37 h93.9 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-93.9 z" fill="#257de0"/>
+<text x="335.9" y="49.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">9.9M</text>
+<text x="220.0" y="75.0" font-size="12" fill="#191919" text-anchor="end" font-weight="400">_encoder</text>
+<path d="M230,63 h23.5 a4,4 0 0 1 4,4 v6 a4,4 0 0 1 -4,4 h-23.5 z" fill="#257de0"/>
+<text x="265.5" y="75.0" font-size="12" fill="#191919" text-anchor="start" font-weight="400">2.8M</text>
+<text x="230.0" y="102.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">numbers stored</text>
+</svg>

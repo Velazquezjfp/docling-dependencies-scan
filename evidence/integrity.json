@@ -1,0 +1,901 @@
+{
+  "checked": "2026-12-05 15:13 UTC",
+  "files": [
+    {
+      "repo": "docling-project/docling-layout-heron",
+      "commit": "8f39ad3c0b4c58e9c2d2c84a38465abf757272d8",
+      "path": "model.safetensors",
+      "url": "https://huggingface.co/docling-project/docling-layout-heron/resolve/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/model.safetensors",
+      "storage": "lfs",
+      "size": 171658996,
+      "size_matches": true,
+      "sha256": "00333a43451945aaf89db8ca9c0a17e75d1537c17db60fdb91aa95f4c7929e0c",
+      "published_sha256": "00333a43451945aaf89db8ca9c0a17e75d1537c17db60fdb91aa95f4c7929e0c",
+      "sha256_matches": true,
+      "git_blob_id": "fdbf7f57ab84ba924eab94530c6cabb0a5d83a5e",
+      "published_git_blob_id": "fdbf7f57ab84ba924eab94530c6cabb0a5d83a5e",
+      "git_blob_id_matches": true,
+      "hub_scans": {
+        "overall": "safe",
+        "protectAiScan": {
+          "status": "safe",
+          "message": "This file has no security findings."
+        },
+        "avScan": {
+          "status": "safe",
+          "message": "No security issues detected"
+        },
+        "pickleImportScan": {
+          "status": "unscanned",
+          "message": ""
+        },
+        "virusTotalScan": {
+          "status": "safe",
+          "message": "0/74 engines detect it as malicious."
+        },
+        "jFrogScan": {
+          "status": "safe",
+          "message": "Safe model, does not support code execution on load."
+        }
+      }
+    },
+    {
+      "repo": "docling-project/docling-layout-heron",
+      "commit": "8f39ad3c0b4c58e9c2d2c84a38465abf757272d8",
+      "path": "config.json",
+      "url": "https://huggingface.co/docling-project/docling-layout-heron/resolve/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/config.json",
+      "storage": "git",
+      "size": 3268,
+      "size_matches": true,
+      "sha256": "fdea30805ce2f5666b147fca941dcdd27ad468e27d6ed21902207d3da056a97d",
+      "published_sha256": null,
+      "sha256_matches": null,
+      "git_blob_id": "98434d37ace2399b824d685b0795ab7a68e53dd2",
+      "published_git_blob_id": "98434d37ace2399b824d685b0795ab7a68e53dd2",
+      "git_blob_id_matches": true,
+      "hub_scans": {
+        "overall": "safe",
+        "protectAiScan": {
+          "status": "safe",
+          "message": "This file has no security findings."
+        },
+        "avScan": {
+          "status": "safe",
+          "message": "No security issues detected"
+        },
+        "pickleImportScan": {
+          "status": "unscanned",
+          "message": ""
+        },
+        "virusTotalScan": {
+          "status": "unscanned",
+          "message": ""
+        },
+        "jFrogScan": {
+          "status": "unscanned",
+          "message": "Not a machine-learning model"
+        }
+      }
+    },
+    {
+      "repo": "docling-project/docling-layout-heron",
+      "commit": "8f39ad3c0b4c58e9c2d2c84a38465abf757272d8",
+      "path": "preprocessor_config.json",
+      "url": "https://huggingface.co/docling-project/docling-layout-heron/resolve/8f39ad3c0b4c58e9c2d2c84a38465abf757272d8/preprocessor_config.json",
+      "storage": "git",
+      "size": 444,
+      "size_matches": true,
+      "sha256": "cd38cd59999e7a95d68e487fbe5132df3d4e5c32a0836add57e6126ba0c4eaf1",
+      "published_sha256": null,
+      "sha256_matches": null,
+      "git_blob_id": "fcdff16b42e5ebc51d28f59184490c6eff91a88b",
+      "published_git_blob_id": "fcdff16b42e5ebc51d28f59184490c6eff91a88b",
+      "git_blob_id_matches": true,
+      "hub_scans": {
+        "overall": "safe",
+        "protectAiScan": {
+          "status": "safe",
+          "message": "This file has no security findings."
+        },
+        "avScan": {
+          "status": "safe",
+          "message": "No security issues detected"
+        },
+        "pickleImportScan": {
+          "status": "unscanned",
+          "message": ""
+        },
+        "virusTotalScan": {
+          "status": "unscanned",
+          "message": ""
+        },
+        "jFrogScan": {
+          "status": "unscanned",
+          "message": "Not a machine-learning model"
+        }
+      }
+    },
+    {
+      "repo": "docling-project/docling-models",
+      "commit": "fc0f2d45e2218ea24bce5045f58a389aed16dc23",
+      "path": "model_artifacts/tableformer/accurate/tableformer_accurate.safetensors",
+      "url": "https://huggingface.co/docling-project/docling-models/resolve/fc0f2d45e2218ea24bce5045f58a389aed16dc23/model_artifacts/tableformer/accurate/tableformer_accurate.safetensors",
+      "storage": "lfs",
+      "size": 212758388,
+      "size_matches": true,
+      "sha256": "2a7d6c924b3cd12fb99a09280ca9c33a89c5d60b93253617d2e088c1a40374d9",
+      "published_sha256": "2a7d6c924b3cd12fb99a09280ca9c33a89c5d60b93253617d2e088c1a40374d9",
+      "sha256_matches": true,
+      "git_blob_id": "fd1dc0d8a2abf0cf9f5a3b4318ba3a20d5bd37df",
+      "published_git_blob_id": "fd1dc0d8a2abf0cf9f5a3b4318ba3a20d5bd37df",
+      "git_blob_id_matches": true,
+      "hub_scans": {
+        "overall": "safe",
+        "protectAiScan": {
+          "status": "safe",
+          "message": "This file has no security findings."
+        },
+        "avScan": {
+          "status": "safe",
+          "message": "No security issues detected"
+        },
+        "pickleImportScan": {
+          "status": "unscanned",
+          "message": ""
+        },
+        "virusTotalScan": {
+          "status": "safe",
+          "message": "0/76 engines detect it as malicious."
+        },
+        "jFrogScan": {
+          "status": "safe",
+          "message": "Safe model, does not support code execution on load."
+        }
+      }
+    },
+    {
+      "repo": "docling-project/docling-models",
+      "commit": "fc0f2d45e2218ea24bce5045f58a389aed16dc23",
+      "path": "model_artifacts/tableformer/accurate/tm_config.json",
+      "url": "https://huggingface.co/docling-project/docling-models/resolve/fc0f2d45e2218ea24bce5045f58a389aed16dc23/model_artifacts/tableformer/accurate/tm_config.json",
+      "storage": "git",
+      "size": 7060,
+      "size_matches": true,
+      "sha256": "984e122ceb8ccf84d84c9d2882f6f2302a44b4f1e577babd6289892c36f3cffd",
+      "published_sha256": null,
+      "sha256_matches": null,
+      "git_blob_id": "5036aa114b9393f607440cb0f6cc54229b5b30e1",
+      "published_git_blob_id": "5036aa114b9393f607440cb0f6cc54229b5b30e1",
+      "git_blob_id_matches": true,
+      "hub_scans": {
+        "overall": "safe",
+        "protectAiScan": {
+          "status": "safe",
+          "message": "This file has no security findings."
+        },
+        "avScan": {
+          "status": "safe",
+          "message": "No security issues detected"
+        },
+        "pickleImportScan": {
+          "status": "unscanned",
+          "message": ""
+        },
+        "virusTotalScan": {
+          "status": "unscanned",
+          "message": ""
+        },
+        "jFrogScan": {
+          "status": "unscanned",
+          "message": "Not a machine-learning model"
+        }
+      }
+    },
+    {
+      "repo": "docling-project/docling-models",
+      "commit": "fc0f2d45e2218ea24bce5045f58a389aed16dc23",
+      "path": "config.json",
+      "url": "https://huggingface.co/docling-project/docling-models/resolve/fc0f2d45e2218ea24bce5045f58a389aed16dc23/config.json",
+      "storage": "git",
+      "size": 41,
+      "size_matches": true,
+      "sha256": "9c34024dc28ff47b75818f415e769809798c29bf9bde6f2ccc63a4acb62396d9",
+      "published_sha256": null,
+      "sha256_matches": null,
+      "git_blob_id": "4dc84c9101238bb955158144660155da99438490",
+      "published_git_blob_id": "4dc84c9101238bb955158144660155da99438490",
+      "git_blob_id_matches": true,
+      "hub_scans": {
+        "overall": "safe",
+        "protectAiScan": {
+          "status": "safe",
+          "message": "This file has no security findings."
+        },
+        "avScan": {
+          "status": "safe",
+          "message": "No security issues detected"
+        },
+        "pickleImportScan": {
+          "status": "unscanned",
+          "message": ""
+        },
+        "virusTotalScan": {
+          "status": "unscanned",
+          "message": ""
+        },
+        "jFrogScan": {
+          "status": "unscanned",
+          "message": "Not a machine-learning model"
+        }
+      }
+    },
+    {
+      "repo": "intfloat/multilingual-e5-large",
+      "commit": "3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3",
+      "path": "tokenizer.json",
+      "url": "https://huggingface.co/intfloat/multilingual-e5-large/resolve/3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3/tokenizer.json",
+      "storage": "lfs",
+      "size": 17082660,
+      "size_matches": true,
+      "sha256": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626",
+      "published_sha256": "62c24cdc13d4c9952d63718d6c9fa4c287974249e16b7ade6d5a85e7bbb75626",
+      "sha256_matches": true,
+      "git_blob_id": "b77624b6c85b399b6d11c581617e579ce832af28",
+      "published_git_blob_id": "b77624b6c85b399b6d11c581617e579ce832af28",
+      "git_blob_id_matches": true,
+      "hub_scans": {
+        "overall": "safe",
+        "protectAiScan": {
+          "status": "safe",
+          "message": "This file has no security findings."
+        },
+        "avScan": {
+          "status": "safe",
+          "message": "No security issues detected"
+        },
+        "pickleImportScan": {
+          "status": "unscanned",
+          "message": ""
+        },
+        "virusTotalScan": {
+          "status": "safe",
+          "message": "0/75 engines detect it as malicious."
+        },
+        "jFrogScan": {
+          "status": "unscanned",
+          "message": "Not a machine-learning model"
+        }
+      }
+    },
+    {
+      "repo": "intfloat/multilingual-e5-large",
+      "commit": "3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3",
+      "path": "tokenizer_config.json",
+      "url": "https://huggingface.co/intfloat/multilingual-e5-large/resolve/3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3/tokenizer_config.json",
+      "storage": "git",
+      "size": 418,
+      "size_matches": true,
+      "sha256": "efb5c0d09722e5fe59a462cd2a9976ee216d55b037597d997cd3fe833216da15",
+      "published_sha256": null,
+      "sha256_matches": null,
+      "git_blob_id": "6de1940d16d38be9877bf7cc228c9377841b311f",
+      "published_git_blob_id": "6de1940d16d38be9877bf7cc228c9377841b311f",
+      "git_blob_id_matches": true,
+      "hub_scans": {
+        "overall": "safe",
+        "protectAiScan": {
+          "status": "safe",
+          "message": "This file has no security findings."
+        },
+        "avScan": {
+          "status": "safe",
+          "message": "No security issues detected"
+        },
+        "pickleImportScan": {
+          "status": "safe",
+          "message": ""
+        },
+        "virusTotalScan": {
+          "status": "unscanned",
+          "message": ""
+        },
+        "jFrogScan": {
+          "status": "unscanned",
+          "message": "Not a machine-learning model"
+        }
+      }
+    },
+    {
+      "repo": "intfloat/multilingual-e5-large",
+      "commit": "3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3",
+      "path": "special_tokens_map.json",
+      "url": "https://huggingface.co/intfloat/multilingual-e5-large/resolve/3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3/special_tokens_map.json",
+      "storage": "git",
+      "size": 280,
+      "size_matches": true,
+      "sha256": "06e405a36dfe4b9604f484f6a1e619af1a7f7d09e34a8555eb0b77b66318067f",
+      "published_sha256": null,
+      "sha256_matches": null,
+      "git_blob_id": "d5698132694f4f1bcff08fa7d937b1701812598e",
+      "published_git_blob_id": "d5698132694f4f1bcff08fa7d937b1701812598e",
+      "git_blob_id_matches": true,
+      "hub_scans": {
+        "overall": "safe",
+        "protectAiScan": {
+          "status": "safe",
+          "message": "This file has no security findings."
+        },
+        "avScan": {
+          "status": "safe",
+          "message": "No security issues detected"
+        },
+        "pickleImportScan": {
+          "status": "unscanned",
+          "message": ""
+        },
+        "virusTotalScan": {
+          "status": "unscanned",
+          "message": ""
+        },
+        "jFrogScan": {
+          "status": "unscanned",
+          "message": "Not a machine-learning model"
+        }
+      }
+    },
+    {
+      "repo": "intfloat/multilingual-e5-large",
+      "commit": "3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3",
+      "path": "config.json",
+      "url": "https://huggingface.co/intfloat/multilingual-e5-large/resolve/3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3/config.json",
+      "storage": "git",
+      "size": 690,
+      "size_matches": true,
+      "sha256": "e42d98d0c211928d788467aa951000391017f647c76ca8ce2ef6dd8d0c9ce5ca",
+      "published_sha256": null,
+      "sha256_matches": null,
+      "git_blob_id": "fc68c8c9ccbe4af4c95b6c9f8d4a3b8d6c790768",
+      "published_git_blob_id": "fc68c8c9ccbe4af4c95b6c9f8d4a3b8d6c790768",
+      "git_blob_id_matches": true,
+      "hub_scans": {
+        "overall": "safe",
+        "protectAiScan": {
+          "status": "safe",
+          "message": "This file has no security findings."
+        },
+        "avScan": {
+          "status": "safe",
+          "message": "No security issues detected"
+        },
+        "pickleImportScan": {
+          "status": "unscanned",
+          "message": ""
+        },
+        "virusTotalScan": {
+          "status": "unscanned",
+          "message": ""
+        },
+        "jFrogScan": {
+          "status": "unscanned",
+          "message": "Not a machine-learning model"
+        }
+      }
+    },
+    {
+      "repo": "sentence-transformers/all-MiniLM-L6-v2",
+      "commit": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "path": "tokenizer.json",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer.json",
+      "storage": "git",
+      "size": 466247,
+      "size_matches": true,
+      "sha256": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037",
+      "published_sha256": null,
+      "sha256_matches": null,
+      "git_blob_id": "cb202bfe2e3c98645018a6d12f182a434c9d3e02",
+      "published_git_blob_id": "cb202bfe2e3c98645018a6d12f182a434c9d3e02",
+      "git_blob_id_matches": true,
+      "hub_scans": {
+        "overall": "safe",
+        "protectAiScan": {
+          "status": "safe",
+          "message": "This file has no security findings."
+        },
+        "avScan": {
+          "status": "safe",
+          "message": "No security issues detected"
+        },
+        "pickleImportScan": {
+          "status": "unscanned",
+          "message": ""
+        },
+        "virusTotalScan": {
+          "status": "unscanned",
+          "message": ""
+        },
+        "jFrogScan": {
+          "status": "unscanned",
+          "message": "Not a machine-learning model"
+        }
+      }
+    },
+    {
+      "repo": "sentence-transformers/all-MiniLM-L6-v2",
+      "commit": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "path": "vocab.txt",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/vocab.txt",
+      "storage": "git",
+      "size": 231508,
+      "size_matches": true,
+      "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3",
+      "published_sha256": null,
+      "sha256_matches": null,
+      "git_blob_id": "fb140275c155a9c7c5a3b3e0e77a9e839594a938",
+      "published_git_blob_id": "fb140275c155a9c7c5a3b3e0e77a9e839594a938",
+      "git_blob_id_matches": true,
+      "hub_scans": {
+        "overall": "safe",
+        "protectAiScan": {
+          "status": "unscanned",
+          "message": ""
+        },
+        "avScan": {
+          "status": "safe",
+          "message": "No security issues detected"
+        },
+        "pickleImportScan": {
+          "status": "unscanned",
+          "message": ""
+        },
+        "virusTotalScan": {
+          "status": "unscanned",
+          "message": ""
+        },
+        "jFrogScan": {
+          "status": "unscanned",
+          "message": "Not a machine-learning model"
+        }
+      }
+    },
+    {
+      "repo": "sentence-transformers/all-MiniLM-L6-v2",
+      "commit": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "path": "tokenizer_config.json",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer_config.json",
+      "storage": "git",
+      "size": 350,
+      "size_matches": true,
+      "sha256": "acb92769e8195aabd29b7b2137a9e6d6e25c476a4f15aa4355c233426c61576b",
+      "published_sha256": null,
+      "sha256_matches": null,
+      "git_blob_id": "c79f2b6a0cea6f4b564fed1938984bace9d30ff0",
+      "published_git_blob_id": "c79f2b6a0cea6f4b564fed1938984bace9d30ff0",
+      "git_blob_id_matches": true,
+      "hub_scans": {
+        "overall": "safe",
+        "protectAiScan": {
+          "status": "safe",
+          "message": "This file has no security findings."
+        },
+        "avScan": {
+          "status": "safe",
+          "message": "No security issues detected"
+        },
+        "pickleImportScan": {
+          "status": "unscanned",
+          "message": ""
+        },
+        "virusTotalScan": {
+          "status": "unscanned",
+          "message": ""
+        },
+        "jFrogScan": {
+          "status": "unscanned",
+          "message": "Not a machine-learning model"
+        }
+      }
+    },
+    {
+      "repo": "sentence-transformers/all-MiniLM-L6-v2",
+      "commit": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "path": "special_tokens_map.json",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/special_tokens_map.json",
+      "storage": "git",
+      "size": 112,
+      "size_matches": true,
+      "sha256": "303df45a03609e4ead04bc3dc1536d0ab19b5358db685b6f3da123d05ec200e3",
+      "published_sha256": null,
+      "sha256_matches": null,
+      "git_blob_id": "e7b0375001f109a6b8873d756ad4f7bbb15fbaa5",
+      "published_git_blob_id": "e7b0375001f109a6b8873d756ad4f7bbb15fbaa5",
+      "git_blob_id_matches": true,
+      "hub_scans": {
+        "overall": "safe",
+        "protectAiScan": {
+          "status": "safe",
+          "message": "This file has no security findings."
+        },
+        "avScan": {
+          "status": "safe",
+          "message": "No security issues detected"
+        },
+        "pickleImportScan": {
+          "status": "unscanned",
+          "message": ""
+        },
+        "virusTotalScan": {
+          "status": "unscanned",
+          "message": ""
+        },
+        "jFrogScan": {
+          "status": "unscanned",
+          "message": "Not a machine-learning model"
+        }
+      }
+    },
+    {
+      "repo": "sentence-transformers/all-MiniLM-L6-v2",
+      "commit": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "path": "config.json",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json",
+      "storage": "git",
+      "size": 612,
+      "size_matches": true,
+      "sha256": "953f9c0d463486b10a6871cc2fd59f223b2c70184f49815e7efbcab5d8908b41",
+      "published_sha256": null,
+      "sha256_matches": null,
+      "git_blob_id": "72b987fd805cfa2b58c4c8c952b274a11bfd5a00",
+      "published_git_blob_id": "72b987fd805cfa2b58c4c8c952b274a11bfd5a00",
+      "git_blob_id_matches": true,
+      "hub_scans": {
+        "overall": "queued",
+        "protectAiScan": {
+          "status": "safe",
+          "message": "This file has no security findings."
+        },
+        "avScan": {
+          "status": "safe",
+          "message": "No security issues detected"
+        },
+        "pickleImportScan": {
+          "status": "unscanned",
+          "message": ""
+        },
+        "virusTotalScan": {
+          "status": "unscanned",
+          "message": ""
+        },
+        "jFrogScan": {
+          "status": "queued",
+          "message": ""
+        }
+      }
+    }
+  ],
+  "repositories": [
+    {
+      "repo": "docling-project/docling-layout-heron",
+      "commit": "8f39ad3c0b4c58e9c2d2c84a38465abf757272d8",
+      "files_in_repository": 6,
+      "files_fetched": 3,
+      "not_fetched": [
+        {
+          "path": ".gitattributes",
+          "size": 1519
+        },
+        {
+          "path": "README.md",
+          "size": 3219
+        },
+        {
+          "path": "docling_heron_400.png",
+          "size": 96925
+        }
+      ]
+    },
+    {
+      "repo": "docling-project/docling-models",
+      "commit": "fc0f2d45e2218ea24bce5045f58a389aed16dc23",
+      "files_in_repository": 8,
+      "files_fetched": 3,
+      "not_fetched": [
+        {
+          "path": ".gitattributes",
+          "size": 1905
+        },
+        {
+          "path": ".gitignore",
+          "size": 5180
+        },
+        {
+          "path": "README.md",
+          "size": 3413
+        },
+        {
+          "path": "model_artifacts/tableformer/fast/tableformer_fast.safetensors",
+          "size": 145453276
+        },
+        {
+          "path": "model_artifacts/tableformer/fast/tm_config.json",
+          "size": 7060
+        }
+      ]
+    },
+    {
+      "repo": "intfloat/multilingual-e5-large",
+      "commit": "3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3",
+      "files_in_repository": 44,
+      "files_fetched": 4,
+      "not_fetched": [
+        {
+          "path": ".eval_results/ArguAna.yaml",
+          "size": 575
+        },
+        {
+          "path": ".eval_results/BrightAopsRetrieval.yaml",
+          "size": 641
+        },
+        {
+          "path": ".eval_results/BrightBiologyLongRetrieval.yaml",
+          "size": 651
+        },
+        {
+          "path": ".eval_results/BrightBiologyRetrieval.yaml",
+          "size": 647
+        },
+        {
+          "path": ".eval_results/BrightEarthScienceLongRetrieval.yaml",
+          "size": 663
+        },
+        {
+          "path": ".eval_results/BrightEarthScienceRetrieval.yaml",
+          "size": 659
+        },
+        {
+          "path": ".eval_results/BrightEconomicsLongRetrieval.yaml",
+          "size": 657
+        },
+        {
+          "path": ".eval_results/BrightEconomicsRetrieval.yaml",
+          "size": 651
+        },
+        {
+          "path": ".eval_results/BrightLeetcodeRetrieval.yaml",
+          "size": 651
+        },
+        {
+          "path": ".eval_results/BrightPonyLongRetrieval.yaml",
+          "size": 645
+        },
+        {
+          "path": ".eval_results/BrightPonyRetrieval.yaml",
+          "size": 643
+        },
+        {
+          "path": ".eval_results/BrightPsychologyLongRetrieval.yaml",
+          "size": 657
+        },
+        {
+          "path": ".eval_results/BrightPsychologyRetrieval.yaml",
+          "size": 653
+        },
+        {
+          "path": ".eval_results/BrightRoboticsLongRetrieval.yaml",
+          "size": 653
+        },
+        {
+          "path": ".eval_results/BrightRoboticsRetrieval.yaml",
+          "size": 651
+        },
+        {
+          "path": ".eval_results/BrightStackoverflowLongRetrieval.yaml",
+          "size": 665
+        },
+        {
+          "path": ".eval_results/BrightStackoverflowRetrieval.yaml",
+          "size": 659
+        },
+        {
+          "path": ".eval_results/BrightSustainableLivingLongRetrieval.yaml",
+          "size": 671
+        },
+        {
+          "path": ".eval_results/BrightSustainableLivingRetrieval.yaml",
+          "size": 667
+        },
+        {
+          "path": ".eval_results/BrightTheoremQAQuestionsRetrieval.yaml",
+          "size": 671
+        },
+        {
+          "path": ".eval_results/BrightTheoremQATheoremsRetrieval.yaml",
+          "size": 667
+        },
+        {
+          "path": ".gitattributes",
+          "size": 1627
+        },
+        {
+          "path": "1_Pooling/config.json",
+          "size": 201
+        },
+        {
+          "path": "README.md",
+          "size": 160024
+        },
+        {
+          "path": "model.safetensors",
+          "size": 2239611368
+        },
+        {
+          "path": "modules.json",
+          "size": 387
+        },
+        {
+          "path": "onnx/config.json",
+          "size": 688
+        },
+        {
+          "path": "onnx/model.onnx",
+          "size": 545850
+        },
+        {
+          "path": "onnx/model.onnx_data",
+          "size": 2235363328
+        },
+        {
+          "path": "onnx/model_O4.onnx",
+          "size": 80602
+        },
+        {
+          "path": "onnx/model_qint8_avx512_vnni.onnx",
+          "size": 561845741
+        },
+        {
+          "path": "onnx/sentencepiece.bpe.model",
+          "size": 5069051
+        },
+        {
+          "path": "onnx/special_tokens_map.json",
+          "size": 280
+        },
+        {
+          "path": "onnx/tokenizer.json",
+          "size": 17082660
+        },
+        {
+          "path": "onnx/tokenizer_config.json",
+          "size": 418
+        },
+        {
+          "path": "openvino/openvino_model.bin",
+          "size": 2235367600
+        },
+        {
+          "path": "openvino/openvino_model.xml",
+          "size": 712940
+        },
+        {
+          "path": "pytorch_model.bin",
+          "size": 2239689649
+        },
+        {
+          "path": "sentence_bert_config.json",
+          "size": 57
+        },
+        {
+          "path": "sentencepiece.bpe.model",
+          "size": 5069051
+        }
+      ]
+    },
+    {
+      "repo": "sentence-transformers/all-MiniLM-L6-v2",
+      "commit": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+      "files_in_repository": 30,
+      "files_fetched": 5,
+      "not_fetched": [
+        {
+          "path": ".gitattributes",
+          "size": 1229
+        },
+        {
+          "path": "1_Pooling/config.json",
+          "size": 190
+        },
+        {
+          "path": "README.md",
+          "size": 10502
+        },
+        {
+          "path": "config_sentence_transformers.json",
+          "size": 116
+        },
+        {
+          "path": "data_config.json",
+          "size": 39265
+        },
+        {
+          "path": "model.safetensors",
+          "size": 90868376
+        },
+        {
+          "path": "modules.json",
+          "size": 349
+        },
+        {
+          "path": "onnx/model.onnx",
+          "size": 90405214
+        },
+        {
+          "path": "onnx/model_O1.onnx",
+          "size": 90360328
+        },
+        {
+          "path": "onnx/model_O2.onnx",
+          "size": 90326566
+        },
+        {
+          "path": "onnx/model_O3.onnx",
+          "size": 90326497
+        },
+        {
+          "path": "onnx/model_O4.onnx",
+          "size": 45212349
+        },
+        {
+          "path": "onnx/model_qint8_arm64.onnx",
+          "size": 23026053
+        },
+        {
+          "path": "onnx/model_qint8_avx512.onnx",
+          "size": 23026053
+        },
+        {
+          "path": "onnx/model_qint8_avx512_vnni.onnx",
+          "size": 23026053
+        },
+        {
+          "path": "onnx/model_quint8_avx2.onnx",
+          "size": 23046789
+        },
+        {
+          "path": "openvino/openvino_model.bin",
+          "size": 90265744
+        },
+        {
+          "path": "openvino/openvino_model.xml",
+          "size": 211315
+        },
+        {
+          "path": "openvino/openvino_model_qint8_quantized.bin",
+          "size": 22933664
+        },
+        {
+          "path": "openvino/openvino_model_qint8_quantized.xml",
+          "size": 368006
+        },
+        {
+          "path": "pytorch_model.bin",
+          "size": 90888945
+        },
+        {
+          "path": "rust_model.ot",
+          "size": 90887379
+        },
+        {
+          "path": "sentence_bert_config.json",
+          "size": 53
+        },
+        {
+          "path": "tf_model.h5",
+          "size": 91005696
+        },
+        {
+          "path": "train_script.py",
+          "size": 13156
+        }
+      ]
+    }
+  ]
+}

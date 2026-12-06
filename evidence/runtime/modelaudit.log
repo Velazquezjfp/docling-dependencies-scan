@@ -1,0 +1,13 @@
+────────────────────────────────────────────────────────────────────────────────
+ModelAudit Security Scanner
+Scanning for potential security issues in ML model files
+────────────────────────────────────────────────────────────────────────────────
+Paths to scan: /artifacts
+────────────────────────────────────────────────────────────────────────────────
+
+Scanning /artifacts...
+2026-12-05 15:21:39,456 - posthog - ERROR - [PostHog] 3 event(s) not persisted by /i/v1/analytics/events: CaptureError from ConnectionError (status=0)
+2026-12-05 15:21:45,357 - posthog - ERROR - [PostHog] 15 event(s) not persisted by /i/v1/analytics/events: CaptureError from ConnectionError (status=0)
+Scanned /artifacts: Found 1 issue
+Results written to /out/modelaudit.json
+2026-12-05 15:21:46,759 - posthog - ERROR - [PostHog] 12 event(s) not persisted by /i/v1/analytics/events: CaptureError from ConnectionError (status=0)

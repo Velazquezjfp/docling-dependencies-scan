@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 128" width="720" height="128" role="img" aria-label="Byte layout of the file" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+<rect width="720" height="128" fill="#ffffff"/>
+<rect x="0" y="0" width="148" height="72" rx="4" fill="#cce3fd"/>
+<text x="12.0" y="24.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Length field</text>
+<text x="12.0" y="44.0" font-size="13" fill="#191919" text-anchor="start" font-weight="400">8 bytes</text>
+<text x="12.0" y="62.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">says how long the index is</text>
+<rect x="150" y="0" width="248" height="72" rx="4" fill="#b6d5f8"/>
+<text x="162.0" y="24.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Index</text>
+<text x="162.0" y="44.0" font-size="13" fill="#191919" text-anchor="start" font-weight="400">40,784 bytes</text>
+<text x="162.0" y="62.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">JSON text: name, type, shape, position</text>
+<rect x="400" y="0" width="312" height="72" rx="4" fill="#9dc8f7"/>
+<text x="412.0" y="24.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">Numbers</text>
+<text x="412.0" y="44.0" font-size="13" fill="#191919" text-anchor="start" font-weight="400">212,717,596 bytes</text>
+<text x="412.0" y="62.0" font-size="11" fill="#666666" text-anchor="start" font-weight="400">the arrays, back to back</text>
+<text x="0.0" y="98.0" font-size="13" fill="#191919" text-anchor="start" font-weight="400">8 + 40,784 + 212,717,596 = 212,758,388 bytes</text>
+<text x="0.0" y="118.0" font-size="13" fill="#191919" text-anchor="start" font-weight="600">File size 212,758,388 bytes. Unexplained bytes: 0.</text>
+<text x="720.0" y="118.0" font-size="11" fill="#666666" text-anchor="end" font-weight="400">Boxes not to scale</text>
+</svg>

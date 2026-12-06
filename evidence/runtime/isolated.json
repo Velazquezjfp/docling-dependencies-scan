@@ -1,0 +1,49 @@
+[
+  {
+    "step": "Docling: convert PDF with layout model and TableFormer",
+    "ok": true,
+    "detail": {
+      "pages": 6,
+      "tables": 6,
+      "text_items": 98,
+      "pictures": 1
+    },
+    "seconds": 27.0,
+    "events": [
+      {
+        "event": "process",
+        "target": "uname"
+      }
+    ]
+  },
+  {
+    "step": "docling-graph: chunk with the all-MiniLM-L6-v2 tokenizer",
+    "ok": true,
+    "detail": {
+      "chunks": 35,
+      "tokenizer": "HuggingFaceTokenizer"
+    },
+    "seconds": 7.0,
+    "events": []
+  },
+  {
+    "step": "Docling chunker with the multilingual-e5-large tokenizer",
+    "ok": true,
+    "detail": {
+      "chunks": 21,
+      "tokenizer": "XLMRobertaTokenizer",
+      "largest_chunk_tokens": 508
+    },
+    "seconds": 2.2,
+    "events": []
+  },
+  {
+    "step": "Import the LLM client library used by docling-graph (litellm)",
+    "ok": true,
+    "detail": {
+      "litellm": "1.112.2"
+    },
+    "seconds": 0.0,
+    "events": []
+  }
+]

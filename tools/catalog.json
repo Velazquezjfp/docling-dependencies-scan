@@ -1,0 +1,38 @@
+[
+  {
+    "repo": "docling-project/docling-layout-heron",
+    "commit": "8f39ad3c0b4c58e9c2d2c84a38465abf757272d8",
+    "license": "Apache-2.0",
+    "publisher": "Docling project (IBM Research, LF AI & Data)",
+    "purpose": "Layout detection: finds text, table, picture, formula and heading regions on a page",
+    "files": ["model.safetensors", "config.json", "preprocessor_config.json"]
+  },
+  {
+    "repo": "docling-project/docling-models",
+    "commit": "fc0f2d45e2218ea24bce5045f58a389aed16dc23",
+    "license": "CDLA-Permissive-2.0",
+    "publisher": "Docling project (IBM Research, LF AI & Data)",
+    "purpose": "TableFormer (accurate): recognises rows, columns and cells of a table",
+    "files": [
+      "model_artifacts/tableformer/accurate/tableformer_accurate.safetensors",
+      "model_artifacts/tableformer/accurate/tm_config.json",
+      "config.json"
+    ]
+  },
+  {
+    "repo": "intfloat/multilingual-e5-large",
+    "commit": "3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3",
+    "license": "MIT",
+    "publisher": "Microsoft researchers (personal account intfloat)",
+    "purpose": "Tokenizer only: counts tokens so chunks fit the embedding model's limit",
+    "files": ["tokenizer.json", "tokenizer_config.json", "special_tokens_map.json", "config.json"]
+  },
+  {
+    "repo": "sentence-transformers/all-MiniLM-L6-v2",
+    "commit": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+    "license": "Apache-2.0",
+    "publisher": "Sentence Transformers (UKP Lab TU Darmstadt, maintained by Hugging Face)",
+    "purpose": "Tokenizer only: default tokenizer for chunking",
+    "files": ["tokenizer.json", "vocab.txt", "tokenizer_config.json", "special_tokens_map.json", "config.json"]
+  }
+]

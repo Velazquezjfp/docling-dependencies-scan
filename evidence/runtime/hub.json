@@ -1,0 +1,51 @@
+[
+  {
+    "step": "AutoTokenizer.from_pretrained('sentence-transformers/all-MiniLM-L6-v2')",
+    "ok": true,
+    "detail": {
+      "tokenizer": "BertTokenizer"
+    },
+    "seconds": 1.7,
+    "events": [
+      {
+        "event": "resolve",
+        "target": "huggingface.co:443"
+      },
+      {
+        "event": "connect",
+        "target": "('108.138.36.21', 443)"
+      }
+    ],
+    "downloaded": [
+      "config.json",
+      "special_tokens_map.json",
+      "tokenizer.json",
+      "tokenizer_config.json",
+      "vocab.txt"
+    ],
+    "asked_but_absent": [
+      "added_tokens.json",
+      "chat_template.jinja"
+    ]
+  },
+  {
+    "step": "AutoTokenizer.from_pretrained('intfloat/multilingual-e5-large')",
+    "ok": true,
+    "detail": {
+      "tokenizer": "XLMRobertaTokenizer"
+    },
+    "seconds": 6.0,
+    "events": [],
+    "downloaded": [
+      "config.json",
+      "sentencepiece.bpe.model",
+      "special_tokens_map.json",
+      "tokenizer.json",
+      "tokenizer_config.json"
+    ],
+    "asked_but_absent": [
+      "added_tokens.json",
+      "chat_template.jinja"
+    ]
+  }
+]
